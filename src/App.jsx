@@ -10,34 +10,34 @@ const asset = (filename) => `${import.meta.env.BASE_URL}assets/${filename}`;
 
 const events = [
   {
-    weekday: "बुधवार",
+    weekday: "Wednesday",
     day: "09",
-    name: "लगुन",
-    time: "5:00 PM से",
+    name: "Lagun",
+    time: "From 5:00 PM",
     detail:
-      "शुभ मुहूर्त में लगुन की रस्म, परिवार और अपनों के बीच।",
+      "The Lagun ceremony at an auspicious time, surrounded by family and loved ones.",
   },
   {
-    weekday: "गुरुवार",
+    weekday: "Thursday",
     day: "10",
-    name: "मेहंदी",
-    time: "4:00 PM से",
-    detail: "मेहंदी, चाय और लोकगीतों के साथ एक प्यारी शाम।",
-    attire: "पीला और हरा, हल्के कपड़े",
+    name: "Mehendi",
+    time: "From 4:00 PM",
+    detail: "An evening of mehendi, tea, and folk songs.",
+    attire: "Yellow and green, light clothing",
   },
   {
-    weekday: "शुक्रवार",
+    weekday: "Friday",
     day: "11",
-    name: "शादी",
-    time: "बरात 4:00 PM",
-    detail: "बरात की धूम, फेरे और सात वचन मंडप के नीचे।",
+    name: "Wedding",
+    time: "Baraat 4:00 PM",
+    detail: "A joyful baraat, wedding vows, and the seven sacred promises beneath the mandap.",
   },
   {
-    weekday: "शनिवार",
+    weekday: "Saturday",
     day: "12",
     name: "Reception",
-    time: "6:00 PM से",
-    detail: "दावत, शुभकामनाएँ और नाच-गाना, जश्न के आखिरी दिन।",
+    time: "From 6:00 PM",
+    detail: "Dinner, good wishes, music and dancing—the final day of the celebration.",
   },
 ];
 
@@ -125,7 +125,7 @@ function Countdown() {
     return (
       <div className="countdown finished" aria-live="polite">
         <span className="countdown-label">The celebration has begun</span>
-        <span className="countdown-hindi">शुभ विवाह</span>
+        <span className="countdown-hindi">Happy Marriage</span>
       </div>
     );
   }
@@ -404,14 +404,14 @@ function App() {
           <div className="parents">
             <div className="parent-block">
               <span className="parent-label">Mr. &amp; Mrs.</span>
-              <strong>Amar Singh Rathour</strong>
               <strong>Savitri Devi</strong>
+              <strong>Amar Singh Rathour</strong>
               <p>Near Kamla Nehru Inter School, Bhodhasram Road, Firozabad</p>
             </div>
             <div className="parent-block">
               <span className="parent-label">Mr. &amp; Mrs.</span>
-              <strong>Rati Ram Rathore</strong>
               <strong>Rani Devi</strong>
+              <strong>Rati Ram Rathore</strong>
               <p>Rathore Gali, Rambagh, Agra</p>
             </div>
           </div>
@@ -442,32 +442,31 @@ function App() {
 
         <section className="events-section section" id="events">
           <div className="section-heading">
-            <span className="eyebrow" lang="hi">जश्न</span>
-            <h2 lang="hi">कार्यक्रम</h2>
+            <span className="eyebrow" lang="en">Celebration</span>
+            <h2 lang="en">Program</h2>
             <span className="heading-rule" aria-hidden="true" />
-            <p className="section-description" lang="hi">
-              चार दिन, चार खास मौके। आप सबके साथ हर रस्म मनाने का इंतज़ार
-              रहेगा।
+            <p className="section-description" lang="en">
+              Four days, four special occasions. We look forward to celebrating every ritual with all of you.
             </p>
           </div>
           <div className="event-list">
             {events.map((event) => (
               <article
-                className={`event-card${event.name === "Shaadi" ? " event-featured" : ""}`}
+                className={`event-card${event.name === "Wedding" ? " event-featured" : ""}`}
                 key={event.name}
               >
                 <div className="event-date">
-                  <span lang="hi">{event.weekday}</span>
+                  <span lang="en">{event.weekday}</span>
                   <strong>{event.day}</strong>
                   <span>December</span>
                 </div>
                 <div className="event-info">
-                  <h3 lang={event.name === "Reception" ? "en" : "hi"}>
+                  <h3 lang="en">
                     {event.name}
                   </h3>
-                  <span className="event-time" lang="hi">{event.time}</span>
-                  <p lang="hi">{event.detail}</p>
-                  {event.attire && <span className="attire" lang="hi">{event.attire}</span>}
+                  <span className="event-time" lang="en">{event.time}</span>
+                  <p lang="en">{event.detail}</p>
+                  {event.attire && <span className="attire" lang="en">{event.attire}</span>}
                 </div>
                 <span className="event-sparkle" aria-hidden="true">
                   ✳
